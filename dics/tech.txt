@@ -5,3 +5,13 @@ pydantic
 pytest
 httpx
 cursovayarabota
+groupadd
+openapi
+opentelemetry
+pycache
+pyc
+sqlalchemy
+urlopen
+urllib
+useradd
+venv

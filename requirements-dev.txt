@@ -1,6 +1,4 @@
 -r requirements.txt
-ruff
-pytest
-pytest-cov
-httpx
-httpx
+httpx==0.28.1
+pytest==9.2.0
+ruff==0.17.6
