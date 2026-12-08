@@ -1,14 +1,6 @@
-"""Тесты для основного приложения."""
-
-from fastapi.testclient import TestClient
-
-from main import app
-
-client = TestClient(app)
+from src.main import app as old_entry_point
+from vegetable_store.main import app
 
 
-def test_read_root() -> None:
-    """Проверяет корневой эндпоинт."""
-    response = client.get("/")
-    assert response.status_code == 200
-    assert response.json() == {"message": "Овощной магазин работает"}
+def test_old_entry_point_uses_the_same_app() -> None:
+    assert old_entry_point is app

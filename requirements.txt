@@ -1,4 +1,4 @@
-fastapi
-uvicorn[standard]
-pydantic
-python-multipart
+fastapi==0.165.0
+pydantic==2.14.4
+SQLAlchemy==2.0.44
+uvicorn==0.54.0
