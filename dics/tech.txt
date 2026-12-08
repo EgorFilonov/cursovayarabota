@@ -15,3 +15,7 @@ urlopen
 urllib
 useradd
 venv
+executescript
+healthcheck
+outerjoin
+sessionmaker
